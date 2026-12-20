@@ -1,0 +1,42 @@
+\# P2P Infrastructure Lab
+
+
+
+An infrastructure and operations learning project using qBittorrent as the application workload on a dedicated local Ubuntu Server VM.
+
+
+
+The project focuses on reproducible deployment, private management access, monitoring, automation, troubleshooting and recovery.
+
+
+
+\## Planned scope
+
+
+
+\- Ubuntu Server administration and SSH access
+
+\- Docker Compose deployment with persistent storage
+
+\- Nginx reverse proxy and private HTTPS access
+
+\- Prometheus and Grafana monitoring
+
+\- Tested backups and restoration
+
+\- Health-check automation and repository validation
+
+\- Documented failure investigations and operational runbooks
+
+
+
+\## Attribution
+
+
+
+qBittorrent is developed and maintained by its upstream contributors. This project focuses on the infrastructure configuration, operational automation and documentation surrounding the application.
+
+
+
+Third-party components retain their respective licenses.
+

@@ -1,0 +1,26 @@
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+/secrets/
+*.key
+*.pem
+id_rsa
+id_ed25519
+
+# Application runtime data and backups
+/data/
+/downloads/
+/backups/
+*.log
+
+# Virtual machine disks and installation media
+*.vdi
+*.vmdk
+*.iso
+
+# Python runtime files
+.venv/
+__pycache__/
+*.pyc
