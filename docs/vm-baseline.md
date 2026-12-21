@@ -19,8 +19,20 @@ Graphics:            VMSVGA
 Root filesystem:     ext4 on LVM, 19 GiB
 Network adapter 1:   NAT
 Network cable:       Connected
-Port forwarding:     None
 Other adapters:      Disabled
+Guest interface:     enp0s3
+IPv4 assignment:     DHCP
+Guest IPv4 address:  10.0.2.15/24
+Default gateway:     10.0.2.2
+Port forwarding:     TCP 127.0.0.1:2222 -> guest:22 (SSH)
+Management access:   Windows localhost only
+Firewall:            UFW
+Firewall status:     Active, enabled on startup
+Default incoming:    Deny
+Default outgoing:    Allow
+Default routed:      Disabled
+Firewall logging:    Low
+SSH inbound rule:    Allow TCP from 10.0.2.2 to port 22 on enp0s3
 
 ```
 
