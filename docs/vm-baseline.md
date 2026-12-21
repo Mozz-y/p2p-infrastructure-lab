@@ -1,8 +1,8 @@
-\# Dedicated Ubuntu VM baseline
+# Dedicated Ubuntu VM baseline
 
 
 
-\## Configuration
+## Configuration
 
 
 
