@@ -33,6 +33,9 @@ Default outgoing:    Allow
 Default routed:      Disabled
 Firewall logging:    Low
 SSH inbound rule:    Allow TCP from 10.0.2.2 to port 22 on enp0s3
+SSH server:          OpenSSH
+SSH activation:      systemd socket activation
+SSH auth:            Ed25519 public key, password
 
 ```
 
