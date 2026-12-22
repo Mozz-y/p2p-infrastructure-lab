@@ -20,6 +20,10 @@ The project focuses on reproducible deployment, private management access, monit
 
 - Documented failure investigations and operational runbooks
 
+## Documentation
+
+- [VM baseline](docs/vm-baseline.md) — Virtual machine configuration, networking, firewall and SSH settings.
+
 ## Attribution
 
 qBittorrent is developed and maintained by its upstream contributors. This project focuses on the infrastructure configuration, operational automation and documentation surrounding the application.
