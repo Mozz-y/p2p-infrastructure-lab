@@ -24,6 +24,7 @@ The project focuses on reproducible deployment, private management access, monit
 
 - [VM baseline](docs/vm-baseline.md) — Virtual machine configuration, networking, firewall and SSH settings.
 - [Environment setup and access](docs/environment-setup.md) — VM startup, SSH access and repository synchronization.
+- [Incident reports](docs/incidents/) — Documented incidents, investigations, mitigations and recovery procedures.
 
 ## Attribution
 
