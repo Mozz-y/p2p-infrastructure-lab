@@ -11,9 +11,16 @@ id_ed25519
 
 # Application runtime data and backups
 /data/
-/downloads/
+downloads/
 /backups/
 *.log
+
+# qBittorrent runtime configuration and torrent state
+**/qbittorrent/config/
+**/config/qBittorrent/
+qBittorrent.conf
+*.torrent
+*.fastresume
 
 # Virtual machine disks and installation media
 *.vdi
