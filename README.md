@@ -23,7 +23,7 @@ The project focuses on reproducible deployment, private management access, monit
 ## Documentation
 
 - [VM baseline](docs/vm-baseline.md) — Virtual machine configuration, networking, firewall and SSH settings.
-- [Environment setup and access](docs/environment-setup.md) — VM startup, SSH access and repository synchronization.
+- [Lab environment and access](docs/environment-setup.md) — Host and guest roles, management access, repository workflow and Docker runtime.
 - [qBittorrent storage](docs/qbittorrent-storage.md) — Filesystem layout, permissions and mount behaviour.
 - [Incident reports](docs/incidents/) — Documented incidents, investigations, mitigations and recovery procedures.
 
