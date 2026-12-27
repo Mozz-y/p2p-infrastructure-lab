@@ -13,6 +13,8 @@ WorkingDirectory=/etc/p2p-infrastructure-lab
 ExecStartPre=/usr/bin/findmnt -rn -M /srv/qbittorrent/downloads -S /dev/ubuntu-vg/qbittorrent-data -t ext4 -O rw
 ExecStart=/usr/bin/docker compose -f compose.yaml up --exit-code-from qbittorrent qbittorrent
 ExecStop=/usr/bin/docker compose -f compose.yaml stop --timeout 30 qbittorrent
+# Wait for foreground Compose to exit before systemd signals remaining processes
+ExecStop=/bin/sh -c 'while kill -0 "$$MAINPID" 2>/dev/null; do sleep 0.1; done'
 Restart=on-failure
 RestartSec=10s
 TimeoutStopSec=60s
