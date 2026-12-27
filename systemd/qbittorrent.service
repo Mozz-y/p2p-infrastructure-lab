@@ -1,0 +1,21 @@
+[Unit]
+Description=qBittorrent Compose service
+Requires=docker.service
+After=docker.service
+PartOf=docker.service
+RequiresMountsFor=/srv/qbittorrent/downloads
+StartLimitIntervalSec=120
+StartLimitBurst=5
+
+[Service]
+Type=exec
+WorkingDirectory=/etc/p2p-infrastructure-lab
+ExecStartPre=/usr/bin/findmnt -rn -M /srv/qbittorrent/downloads -S /dev/ubuntu-vg/qbittorrent-data -t ext4 -O rw
+ExecStart=/usr/bin/docker compose -f compose.yaml up --exit-code-from qbittorrent qbittorrent
+ExecStop=/usr/bin/docker compose -f compose.yaml stop --timeout 30 qbittorrent
+Restart=on-failure
+RestartSec=10s
+TimeoutStopSec=60s
+
+[Install]
+WantedBy=multi-user.target

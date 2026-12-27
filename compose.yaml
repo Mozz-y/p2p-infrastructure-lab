@@ -1,0 +1,30 @@
+services:
+  qbittorrent:
+    image: lscr.io/linuxserver/qbittorrent@sha256:9bcd82a33cb07a1e22b132f3cc68bb3ac999442da8bed17728d5cf1f4b3eb5af
+    restart: "no"
+
+    environment:
+      PUID: "110"
+      PGID: "110"
+      TZ: "Etc/UTC"
+      UMASK: "027"
+      WEBUI_PORT: "8080"
+      TORRENTING_PORT: "6881"
+
+    ports:
+      - "127.0.0.1:8080:8080/tcp"
+      - "6881:6881/tcp"
+      - "6881:6881/udp"
+
+    volumes:
+      - type: bind
+        source: /srv/qbittorrent/config
+        target: /config
+        bind:
+          create_host_path: false
+
+      - type: bind
+        source: /srv/qbittorrent/downloads/data
+        target: /downloads
+        bind:
+          create_host_path: false
