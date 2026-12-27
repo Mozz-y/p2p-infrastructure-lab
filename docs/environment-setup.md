@@ -9,7 +9,7 @@ The Windows host runs VirtualBox and holds the primary Git checkout. The Ubuntu 
 | Local SSH | Windows PowerShell · `ssh p2p-lab-01` · Ed25519 key authentication |
 | VirtualBox NAT | Windows `127.0.0.1:2222` forwards to guest TCP port `22` |
 | Guest firewall | UFW allows SSH on `enp0s3` from the VirtualBox gateway `10.0.2.2` |
-| Remote access | Tailscale provides private connectivity to the guest |
+| Remote access | Tailscale installed but disabled |
 | Console | VirtualBox Manager on Windows provides direct access during boot or an SSH outage |
 
 Hardware and network settings are in the [VM baseline](vm-baseline.md).
