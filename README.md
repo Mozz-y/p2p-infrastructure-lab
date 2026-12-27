@@ -26,6 +26,7 @@ The project focuses on reproducible deployment, private management access, monit
 - [Lab environment and access](docs/environment-setup.md) — Host and guest roles, management access, repository workflow and Docker runtime.
 - [qBittorrent storage](docs/qbittorrent-storage.md) — Filesystem layout, permissions and mount behaviour.
 - [qBittorrent deployment](docs/qbittorrent-deployment.md) — Container configuration, service lifecycle, peer ports and Web UI access.
+- [qBittorrent operations](docs/qbittorrent-operations.md) — Service controls, health checks, logs, configuration validation and container recreation.
 - [systemd services](systemd/) — Service definitions, startup dependencies, restart policies and graceful shutdown behaviour.
 - [Incident reports](docs/incidents/) — Documented incidents, investigations, mitigations and recovery procedures.
 

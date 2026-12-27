@@ -55,4 +55,13 @@ On shutdown, Compose allows the container 30 seconds to stop. The unit then wait
 
 ## Verified behaviour
 
-The service restarted cleanly and started automatically after a VM reboot. The Web UI accepted the saved credentials and retained the download path, peer settings and authentication controls. Both bind mounts passed write-access checks inside the container as UID/GID `110:110`.
+| Check | Observed result |
+| --- | --- |
+| Configuration | The installed Compose file and systemd unit matched the repository and passed validation. |
+| Storage | Both bind mounts passed write-access checks inside the container as UID/GID `110:110`. The downloaded ISO had mode `0640` and owner `qbittorrent:qbittorrent`. |
+| Transfer | The official Ubuntu Server 24.04.5 LTS AMD64 torrent reached 100%. The 3.80 GiB ISO matched [Canonical's SHA-256 checksum](https://releases.ubuntu.com/24.04/SHA256SUMS). |
+| Service restart | The journal recorded a clean stop and start. The Web UI accepted the saved credentials and retained the download path, peer settings and authentication controls. |
+| Container recreation | The replacement had a new container ID and the same image ID. The torrent resumed seeding at 100% and the ISO checksum still matched. |
+| VM reboot | The downloads volume mounted read-write. The same container started automatically, the Web UI showed the completed torrent seeding and the ISO checksum still matched. |
+
+Routine checks and container replacement are covered in [qBittorrent operations](qbittorrent-operations.md).
