@@ -28,3 +28,22 @@ services:
         target: /downloads
         bind:
           create_host_path: false
+
+  nginx:
+    image: nginx/nginx-unprivileged@sha256:eae2380338fb9c258b9e41c8f0db4f6704d0f1e389188edacb32d7b612f366c8
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+    ports:
+      - "127.0.0.1:8081:8080/tcp"
+
+    volumes:
+      - type: bind
+        source: /etc/p2p-infrastructure-lab/nginx/conf.d
+        target: /etc/nginx/conf.d
+        read_only: true
+        bind:
+          create_host_path: false
